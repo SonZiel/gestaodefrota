@@ -48,7 +48,7 @@ O elo entre eles é a **quilometragem**: o motorista informa a km no checklist, 
 
 Imagens:
 <img width="1819" height="679" alt="Captura de tela 2026-12-17 084347" src="https://github.com/user-attachments/assets/be0ea556-fb83-421e-8868-0774d1252f5d" />
-<img width="1897" height="898" alt="Captura de tela 2026-12-17 084511" src="https://github.com/user-attachments/assets/33033ae2-91b5-4f79-827e-ff01ebe9deff" />
+<img width="1898" height="781" alt="image" src="https://github.com/user-attachments/assets/98ce94f7-8207-4769-8aa0-07cac917fff9" />
 <img width="1897" height="901" alt="Captura de tela 2026-12-17 084644" src="https://github.com/user-attachments/assets/7a615617-0112-479f-b7b8-847dcc316902" />
 <img width="1867" height="858" alt="Captura de tela 2026-12-17 084933" src="https://github.com/user-attachments/assets/96604f4d-16ab-4d00-834b-21aa910ff1f7" />
 <img width="1852" height="860" alt="Captura de tela 2026-12-17 085045" src="https://github.com/user-attachments/assets/7eba9d52-afb5-40b0-a28f-c95eea7860a3" />
